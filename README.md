@@ -1,3 +1,5 @@
+### December 2026: This repo is getting archived
+
 ### Greek Referendum Analysis
 
 This is an analysis of data from the Greek referendum of July 5th 2015. 
